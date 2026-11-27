@@ -4,6 +4,8 @@ proxy-providers:
     type: http
     path: ./proxy-providers/Subscription.yaml
     url: "https://subscription.example.invalid/mihomo"
+    # 订阅地址支持直连时，取消下一行注释，避免下载依赖已有代理节点。
+    # proxy: DIRECT
     interval: 86400
     health-check:
       enable: true
@@ -681,6 +683,8 @@ dns:
     - 'https://1.1.1.1/dns-query#Proxy'
     - 'https://1.0.0.1/dns-query#Proxy'
   nameserver-policy:
+    # 启用订阅直连时，将占位域名换成订阅 URL 的主机名，再取消下一行注释。
+    # 'subscription.example.invalid': 'https://223.5.5.5/dns-query#DIRECT'
     '+.zpayz.cn': 'https://223.5.5.5/dns-query'
     '+.z-pay.cn': 'https://223.5.5.5/dns-query'
     '+.meituan.com': 'https://223.5.5.5/dns-query'
