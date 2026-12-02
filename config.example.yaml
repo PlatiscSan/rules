@@ -601,6 +601,7 @@ rules:
   - GEOSITE,category-ads-all,REJECT
   - DOMAIN,store.fastly.steamstatic.com,Steam
   - DOMAIN,shared.fastly.steamstatic.com,Steam
+  - DOMAIN,avatars.steamstatic.com,Steam
   # Direct CDN rules must precede their broader API rules.
   - RULE-SET,GameCDN,GameCDN
   - RULE-SET,MicrosoftCDN,MicrosoftCDN
