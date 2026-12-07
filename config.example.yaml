@@ -670,6 +670,8 @@ rules:
   - RULE-SET,Twitch,Twitch
   - RULE-SET,Vimeo,Vimeo
   - RULE-SET,Streaming,Streaming
+  # Google Trust Services certificate revocation lists time out over DIRECT.
+  - DOMAIN,c.pki.goog,Proxy
   # Custom routing above takes precedence over mainland China direct rules.
   - GEOSITE,cn,DIRECT
   - GEOIP,CN,DIRECT
