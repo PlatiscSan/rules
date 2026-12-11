@@ -608,6 +608,7 @@ rules:
   - RULE-SET,GameCDN,GameCDN
   - RULE-SET,MicrosoftCDN,MicrosoftCDN
   - RULE-SET,YouTubeCDN,YouTubeCDN
+  - DOMAIN-SUFFIX,gvt1.com,Proxy
   - RULE-SET,GoogleCDN,GoogleCDN
   - DOMAIN,raw.githubusercontent.com,GitHub
   - RULE-SET,GitHubCDN,GitHubCDN
